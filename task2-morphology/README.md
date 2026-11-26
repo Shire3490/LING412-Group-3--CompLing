@@ -23,5 +23,3 @@ python3 fst_analyser.py
 ```bash
 python3 evaluate_heldout.py
 ```
-
-The evaluation writes `results/heldout-results.csv` and prints accuracy. The test forms are kept separate from the development examples in `fst_analyser.py`. The current held-out result is 22/22 correct (100%).
