@@ -23,6 +23,4 @@ The scripts use the first 600 tokens from Task 1 as the annotation sample. The r
 - `data/annotator_b.csv`: second provisional annotation
 - `data/gold.csv`: reconciled development gold data
 - `results/agreement.txt`: Cohen's kappa and agreement counts
-- `results/tagger-evaluation.txt`: baseline tagger accuracy and errors
-
-Replace the provisional annotation files with independent human annotations, preserving the columns and token order, before reporting final results.
+- `results/tagger-evaluation.txt`: baseline tagger accuracy and errors.
