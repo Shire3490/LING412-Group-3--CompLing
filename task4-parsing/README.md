@@ -26,6 +26,4 @@ Expected result:
 ```text
 Examples: 10
 Parsed: 10/10
-```
-
-The grammar covers at least six patterns: intransitive, transitive, ditransitive, copular-adjectival, locative, verb-plus-PP, and transitive-plus-PP. One example has two trees because the small lexicon allows an ambiguity; this is recorded rather than hidden.
+``
